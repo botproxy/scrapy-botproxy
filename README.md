@@ -12,6 +12,9 @@ sessions.
 You need an active subscription. Get one at
 [botproxy.com](https://botproxy.com).
 
+For a walkthrough, see
+[Using Scrapy with rotating proxies](https://botproxy.com/example/using-scrapy-with-ip-rotating-proxies/).
+
 ## Installation
 
     pip install scrapy-botproxy
